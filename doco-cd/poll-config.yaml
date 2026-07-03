@@ -1,0 +1,5 @@
+- source: oci
+  url: ghcr.io/example/deploy-config:production
+  interval: 300
+  target: prod
+  reference: monitoring 
